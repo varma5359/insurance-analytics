@@ -1,0 +1,17 @@
+# Local Python environments and generated files
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local insurance data and generated analytics
+data/
+reports/
+pages_backup/
+
+# Local credentials and runtime output
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
